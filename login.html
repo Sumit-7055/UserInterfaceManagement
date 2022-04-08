@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Officer Login</h2>
+        <form id="loginForm1">
+            <div class="form-group">
+                <label for="userId">User ID:</label>
+                <input type="text" id="userId1" name="userId" required minlength="5" maxlength="20">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password1" name="password" required maxlength="30">
+            </div>
+            <button type="submit"><a href=""></a>Login</button>
+        </form>
+        <div id="errorMessage1" class="error-message"></div>
+    </div>
+    
+    <div class="container">
+        <h2>customer Login</h2>
+        <form id="loginForm2">
+            <div class="form-group">
+                <label for="userId">User ID:</label>
+                <input type="text" id="userId2" name="userId" required minlength="5" maxlength="20">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password2" name="password" required maxlength="30">
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <div id="errorMessage2" class="error-message"></div>
+    </div>
+    <script src="LOGIN.JS"></script>
+
+    <div class="new_user">
+        <label for="new user"><b>New User Register Here!</b></label>
+        <a href="registration.html"><button type="submit">Register Here</button></a>
+
+    </div>
+
+</body>
+
+
+</html>
